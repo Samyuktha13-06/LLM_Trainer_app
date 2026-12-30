@@ -1,0 +1,116 @@
+{
+  "env": {
+    "timestamp": "2026-12-30T13:26:35",
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "cpu_count": 4,
+    "python": "3.13.7",
+    "ram_gb": 15.7,
+    "llama-cpp-python": "0.3.38",
+    "fastmcp": "4.2.9",
+    "mcp": "2.4.1"
+  },
+  "args": {
+    "server": "lab",
+    "servers_file": "C:\\Users\\mulla\\ISI\\mcp-experiments\\servers.json",
+    "n_ctx": 8192,
+    "threads": 2,
+    "gpu_layers": 0,
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 512,
+    "max_steps": 6,
+    "max_result_chars": 4000,
+    "max_desc_chars": null,
+    "no_think": false,
+    "system_prompt": null,
+    "models": [
+      "C:\\Users\\mulla\\ISI\\qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "C:\\Users\\mulla\\ISI\\toolcall_lab\\models\\Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "C:\\Users\\mulla\\ISI\\toolcall_lab\\models\\xLAM-2-1B-fc-r-Q4_K_M.gguf"
+    ],
+    "modes": [
+      "native",
+      "router"
+    ],
+    "prompts": "prompts\\lab.json",
+    "only": null,
+    "out": "C:\\Users\\mulla\\ISI\\mcp-experiments\\results"
+  },
+  "server": [
+    "lab"
+  ],
+  "tools": [
+    {
+      "name": "get_weather",
+      "description_chars": 35
+    },
+    {
+      "name": "calculate",
+      "description_chars": 59
+    },
+    {
+      "name": "convert_currency",
+      "description_chars": 74
+    },
+    {
+      "name": "search_papers",
+      "description_chars": 54
+    },
+    {
+      "name": "send_email",
+      "description_chars": 36
+    }
+  ],
+  "tools_json_chars": 2445,
+  "models": [
+    {
+      "model_name": "qwen2.5-1.5b-instruct",
+      "model_file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "size_label": "1.8B",
+      "file_size_mb": 1065.6,
+      "mode": "native",
+      "load_s": 1.41
+    },
+    {
+      "model_name": "qwen2.5-1.5b-instruct",
+      "model_file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "size_label": "1.8B",
+      "file_size_mb": 1065.6,
+      "mode": "router",
+      "load_s": 1.19
+    },
+    {
+      "model_name": "Llama 3.2 3B Instruct",
+      "model_file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "size_label": "3B",
+      "file_size_mb": 1925.8,
+      "mode": "native",
+      "load_s": 4.48
+    },
+    {
+      "model_name": "Llama 3.2 3B Instruct",
+      "model_file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "size_label": "3B",
+      "file_size_mb": 1925.8,
+      "mode": "router",
+      "load_s": 2.64
+    },
+    {
+      "model_name": "xLAM 2 1b Fc R",
+      "model_file": "xLAM-2-1B-fc-r-Q4_K_M.gguf",
+      "size_label": "1B",
+      "file_size_mb": 940.4,
+      "mode": "native",
+      "load_s": 1.7
+    },
+    {
+      "model_name": "xLAM 2 1b Fc R",
+      "model_file": "xLAM-2-1B-fc-r-Q4_K_M.gguf",
+      "size_label": "1B",
+      "file_size_mb": 940.4,
+      "mode": "router",
+      "load_s": 1.33
+    }
+  ]
+}

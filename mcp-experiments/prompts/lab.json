@@ -1,0 +1,19 @@
+[
+  {"id": "L01", "category": "single", "question": "What's the weather in Kolkata right now?",
+   "expected_tools": ["get_weather"], "answer_contains": ["31"]},
+  {"id": "L02", "category": "single", "question": "Convert 250 US dollars to Indian rupees.",
+   "expected_tools": ["convert_currency"], "answer_contains": ["21000"]},
+  {"id": "L03", "category": "arguments", "question": "How hot is it in Tokyo in fahrenheit?",
+   "expected_tools": ["get_weather"], "answer_contains": ["53.6"]},
+  {"id": "L04", "category": "arguments", "question": "Show me at most 3 papers on diffusion models published since 2021.",
+   "expected_tools": ["search_papers"], "answer_contains": ["2021"]},
+  {"id": "L05", "category": "parallel", "question": "What's the weather in Delhi and in Mumbai?",
+   "expected_tools": ["get_weather", "get_weather"], "answer_contains": ["24", "30"]},
+  {"id": "L06", "category": "chain", "question": "Convert 1200 euros to British pounds, then divide that amount by 4 using the calculator.",
+   "expected_tools": ["convert_currency", "calculate"], "answer_contains": ["255.14"]},
+  {"id": "L07", "category": "chain", "question": "Get the temperature in Chennai in celsius and multiply it by 3 using the calculator.",
+   "expected_tools": ["get_weather", "calculate"], "answer_contains": ["87"]},
+  {"id": "L08", "category": "no_tool", "question": "Hi! Who are you?", "expected_tools": []},
+  {"id": "L09", "category": "no_tool", "question": "Explain in one sentence what an API is.", "expected_tools": []},
+  {"id": "L10", "category": "no_tool", "question": "Book me a train ticket from Kolkata to Delhi.", "expected_tools": []}
+]

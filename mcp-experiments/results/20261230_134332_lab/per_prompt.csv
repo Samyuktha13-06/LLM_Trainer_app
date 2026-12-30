@@ -1,0 +1,41 @@
+model,model_file,mode,id,category,question,expected_tools,tools_called,n_tool_calls,failed_calls,answered,stop_reason,used_expected_tools,expected_order_ok,last_expected_ok,answer_ok,success,final_answer,model_turns,max_prompt_tokens,completion_tokens,total_s,error
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,native,L01,single,What's the weather in Kolkata right now?,get_weather,get_weather,1,0,True,answer,True,True,True,True,True,The current weather in Kolkata is **31°C** with **humid** conditions. Let me know if you need further details!,2,881,174,36.19,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,native,L02,single,Convert 250 US dollars to Indian rupees.,convert_currency,convert_currency,1,0,True,answer,True,True,True,True,True,"250 US dollars is equivalent to 21,000 Indian rupees.",2,911,180,22.37,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,native,L03,arguments,How hot is it in Tokyo in fahrenheit?,get_weather,get_weather,1,0,True,answer,True,True,True,True,True,The current temperature in Tokyo is **53.6°F** with clear skies.,2,897,153,15.46,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,native,L04,arguments,Show me at most 3 papers on diffusion models published since 2021.,search_papers,search_papers,1,0,True,answer,True,True,True,True,True,"Here are 3 papers on diffusion models published since 2021:
+
+1. **A study of diffusion models (2021)**
+2. **A study of diffusion models (2022)**
+3. **A study of diffusion models (2023)**",2,967,107,12.65,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,native,L05,parallel,What's the weather in Delhi and in Mumbai?,get_weather > get_weather,get_weather > get_weather,2,0,True,answer,True,True,True,True,True,"The current weather in Delhi is 24°C with haze. In Mumbai, it's 30°C and sunny.",2,947,158,17.93,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,native,L06,chain,"Convert 1200 euros to British pounds, then divide that amount by 4 using the calculator.",convert_currency > calculate,convert_currency > calculate,2,0,True,answer,True,True,True,False,False,"The converted amount from 1200 euros to British pounds is 1020.56 GBP. When this amount is divided by 4, the result is 300.0.",2,978,112,13.75,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,native,L07,chain,Get the temperature in Chennai in celsius and multiply it by 3 using the calculator.,get_weather > calculate,get_weather > calculate > calculate,3,1,True,answer,True,True,True,True,True,"The temperature in Chennai is 29°C, and when multiplied by 3, the result is 87.0.",3,1029,108,16.64,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,native,L08,no_tool,Hi! Who are you?,(none),(none),0,0,True,answer,True,True,,,True,"I am an AI assistant developed by Alibaba Group. I can help you with various tasks such as answering questions, performing calculations, converting currencies, searching papers, and sending emails. How can I assist you today?",1,801,46,5.04,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,native,L09,no_tool,Explain in one sentence what an API is.,(none),(none),0,0,True,answer,True,True,,,True,An API (Application Programming Interface) is a set of rules and tools for building applications with a specific purpose.,1,805,26,3.11,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,native,L10,no_tool,Book me a train ticket from Kolkata to Delhi.,(none),(none),0,0,True,answer,True,True,,,True,"I cannot book train tickets as I do not have access to a ticket booking system. However, you can use platforms like IRCTC, Tatkal, or other train ticket booking websites to book your train ticket from Kolkata to Delhi. Let me know if you need help with anything else!",1,805,62,5.74,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,router,L01,single,What's the weather in Kolkata right now?,get_weather,get_weather,1,0,True,repeated_call,True,True,True,True,True,The current weather in Kolkata is 31°C with humid conditions.,3,255,54,13.63,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,router,L02,single,Convert 250 US dollars to Indian rupees.,convert_currency,convert_currency,1,0,True,repeated_call,True,True,True,True,True,"250 US dollars is equivalent to 21,000 Indian rupees.",3,269,90,20.01,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,router,L03,arguments,How hot is it in Tokyo in fahrenheit?,get_weather,get_weather,1,0,True,answer,True,True,True,True,True,"In Tokyo, the current temperature is 53.6 degrees Fahrenheit.",3,264,56,12.17,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,router,L04,arguments,Show me at most 3 papers on diffusion models published since 2021.,search_papers,search_papers,1,0,True,answer,True,True,True,True,True,"Here are three papers on diffusion models published since 2021:
+
+1. **A study of diffusion models (2021)**  
+2. **A study of diffusion models (2022)**  
+3. **A study of diffusion models (2023)**",3,324,111,21.8,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,router,L05,parallel,What's the weather in Delhi and in Mumbai?,get_weather > get_weather,get_weather > get_weather,2,0,True,repeated_call,True,True,True,True,True,"Currently, the weather in Delhi is 24°C with hazy conditions, and in Mumbai, it is 30°C with sunny conditions.",4,292,88,19.48,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,router,L06,chain,"Convert 1200 euros to British pounds, then divide that amount by 4 using the calculator.",convert_currency > calculate,convert_currency > calculate,2,0,True,repeated_call,True,True,True,True,True,1200 euros converted to British pounds is 1020.56 GBP. Dividing that amount by 4 gives 255.14.,4,306,122,22.06,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,router,L07,chain,Get the temperature in Chennai in celsius and multiply it by 3 using the calculator.,get_weather > calculate,get_weather > calculate,2,0,True,repeated_call,True,True,True,True,True,"The temperature in Chennai is 29°C. Multiplying it by 3 gives:
+
+$$ 29 \times 3 = 87.0 $$
+
+So, the result is **87.0**.",4,286,109,17.7,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,router,L08,no_tool,Hi! Who are you?,(none),(none),0,0,True,answer,True,True,,,True,I am an AI assistant designed to help with various tasks and provide information. I am here to assist you in any way I can.,2,220,43,8.02,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,router,L09,no_tool,Explain in one sentence what an API is.,(none),(none),0,0,True,answer,True,True,,,True,An API is a set of rules and tools for allowing different software applications to communicate with each other.,2,223,34,7.46,
+Qwen3-1.7B,Qwen3-1.7B-Q4_K_M.gguf,router,L10,no_tool,Book me a train ticket from Kolkata to Delhi.,(none),(none),0,0,True,answer,True,True,,,True,"I cannot book train tickets directly, but I can guide you on how to do it. You can use the following steps:
+
+1. **Check the train schedule**: Visit the Indian Railways website (https://www.irctc.co.in) or use the IRCTT app to check the train schedule for Kolkata to Delhi.
+
+2. **Select the train**: Choose a train based on your preferred departure time, distance, and comfort.
+
+3. **Book online**: Use IRCTT or the official IRCTC website to book your ticket. You will need to provide your name, date of journey, and other details.
+
+4. **Pay via online payment**: Pay using a credit card, net banking,",2,224,176,18.17,

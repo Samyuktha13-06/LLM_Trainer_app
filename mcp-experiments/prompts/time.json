@@ -1,0 +1,7 @@
+[
+  {"id": "T01", "category": "single", "question": "What time is it now in Tokyo?", "expected_tools": ["get_current_time"]},
+  {"id": "T02", "category": "single", "question": "What day of the week is it in London today?", "expected_tools": ["get_current_time"]},
+  {"id": "T03", "category": "arguments", "question": "If it is 09:30 in Kolkata, what time is it in New York?", "expected_tools": ["convert_time"]},
+  {"id": "T04", "category": "arguments", "question": "Convert 18:00 London time to Asia/Tokyo time.", "expected_tools": ["convert_time"]},
+  {"id": "T05", "category": "no_tool", "question": "What is a time zone? Answer in one sentence.", "expected_tools": []}
+]

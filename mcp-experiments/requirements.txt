@@ -1,0 +1,7 @@
+llama-cpp-python==0.3.38
+fastmcp==4.2.9
+huggingface_hub
+# official MCP reference servers used in part (ii)
+mcp-server-time
+mcp-server-fetch
+python-docx

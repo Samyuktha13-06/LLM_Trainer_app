@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "lab": {
+      "comment": "(i) our own FastMCP 4 server, started over stdio",
+      "command": "python",
+      "args": ["servers/lab_tools_server.py"]
+    },
+    "time": {
+      "comment": "(ii) official reference server: pip install mcp-server-time",
+      "command": "python",
+      "args": ["-m", "mcp_server_time", "--local-timezone", "Asia/Kolkata"]
+    },
+    "fetch": {
+      "comment": "(ii) official reference server: pip install mcp-server-fetch (needs internet)",
+      "command": "python",
+      "args": ["-m", "mcp_server_fetch"]
+    },
+    "mospi_local": {
+      "comment": "(ii) MoSPI's open-source server run on this machine: fastmcp run mospi_server.py:mcp --transport http --port 8002 (own venv)",
+      "url": "http://localhost:8002/mcp"
+    },
+    "mospi": {
+      "comment": "(iii) MoSPI's hosted server, Govt. of India (open, no sign-in)",
+      "url": "https://mcp.mospi.gov.in/"
+    }
+  }
+}

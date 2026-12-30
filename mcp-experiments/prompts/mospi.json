@@ -1,0 +1,14 @@
+[
+  {"id": "M01", "category": "discover", "question": "Which statistical datasets does MoSPI provide? Name a few.",
+   "expected_tools": ["list_datasets"]},
+  {"id": "M02", "category": "full_workflow", "question": "What is the latest all-India unemployment rate according to PLFS?",
+   "expected_tools": ["get_indicators", "get_metadata", "get_data"]},
+  {"id": "M03", "category": "full_workflow", "question": "What is the female labour force participation rate in India according to PLFS?",
+   "expected_tools": ["get_indicators", "get_metadata", "get_data"]},
+  {"id": "M04", "category": "full_workflow", "question": "What was India's real GDP growth rate in the latest year in the National Accounts Statistics (NAS)?",
+   "expected_tools": ["get_indicators", "get_metadata", "get_data"]},
+  {"id": "M05", "category": "index_dataset", "question": "What is the latest all-India Consumer Price Index (CPI) general index?",
+   "expected_tools": ["get_metadata", "get_data"]},
+  {"id": "M06", "category": "index_dataset", "question": "What is the latest all-India Index of Industrial Production (IIP) general index?",
+   "expected_tools": ["get_metadata", "get_data"]}
+]

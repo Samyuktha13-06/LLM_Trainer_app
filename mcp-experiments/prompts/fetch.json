@@ -1,0 +1,7 @@
+[
+  {"id": "F01", "category": "single", "question": "Fetch https://example.com and tell me the main heading of the page.",
+   "expected_tools": ["fetch"], "answer_contains": ["Example Domain"]},
+  {"id": "F02", "category": "single", "question": "Read https://www.mospi.gov.in/ and summarise what the website is about in two sentences.",
+   "expected_tools": ["fetch"]},
+  {"id": "F03", "category": "no_tool", "question": "What does the HTTP status code 404 mean?", "expected_tools": []}
+]
